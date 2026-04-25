@@ -1,0 +1,21 @@
+#page{
+    background-color: hsl(346, 80%, 78%);
+}
+#sideNav{
+    background-color:#ffffff !important;
+}
+#sideNav .nav-link{
+    color: #000000;
+}
+.mb-0,.text-primary,.subheading{
+    color: #ffffff !important;
+}
+#mail{
+    color: #ffffff;
+}
+.yy{
+    color: #ffffff;
+}
+.mb-5{
+    color: #ffffff;
+}
